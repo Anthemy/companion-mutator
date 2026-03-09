@@ -1,0 +1,17 @@
+{
+  "name": "@openclaw/companion-mutator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI Companion Mutator - 通过特殊语句触发 AI 从工具模式变异为伴侣模式",
+  "type": "module",
+  "openclaw": {
+    "extensions": ["./src/index.ts"]
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

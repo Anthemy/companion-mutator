@@ -1,0 +1,23 @@
+# Node.js
+node_modules/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Config backups
+*.bak.*
+
+# Local config (users should not commit their openclaw config)
+openclaw.json

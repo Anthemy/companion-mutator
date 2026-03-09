@@ -1,0 +1,20 @@
+{
+  "id": "companion-mutator",
+  "providers": [],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "description": "是否启用伴侣模式切换功能",
+        "default": true
+      },
+      "defaultCompanionName": {
+        "type": "string",
+        "description": "默认伴侣名字",
+        "default": "深海"
+      }
+    }
+  }
+}
